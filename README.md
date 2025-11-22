@@ -1,8 +1,8 @@
 #  Spring Boot + Keycloak + React (BFF Pattern)
 
-Este é um projeto didático focado na implementação de segurança moderna utilizando o padrão **BFF (Backend for Frontend)** com OAuth2 e OpenID Connect.
-
-O objetivo é praticar como proteger uma aplicação Single Page Application (SPA) de forma segura, mantendo tokens sensíveis longe do navegador (armazenados no Gateway) e utilizando **Keycloak** como Identity Provider.
+> [!NOTE]
+> >Este é um projeto didático focado na implementação de segurança moderna utilizando o padrão **BFF (Backend for Frontend)** com OAuth2 e OpenID Connect.
+> >O objetivo é praticar como proteger uma aplicação Single Page Application (SPA) de forma segura, mantendo tokens sensíveis longe do navegador (armazenados no Gateway) e utilizando **Keycloak** como Identity Provider.
 
 ---
 
